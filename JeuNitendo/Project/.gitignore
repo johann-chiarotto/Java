@@ -1,0 +1,26 @@
+# Ignorer le dossier de compilation
+bin/
+out/
+build/
+
+# Fichiers spécifiques à l'IDE
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.ear
+*.nar
+*.iml
+*.ipr
+*.iws
+.idea/
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+
+# Fichiers système
+.DS_Store
+Thumbs.db
